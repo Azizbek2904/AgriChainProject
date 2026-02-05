@@ -1,0 +1,83 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "beforeAll",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "testGetFarm",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "testRegisterFarm",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"tests/FarmRegistry_test.sol": "FarmRegistryTest"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/FarmRegistry.sol": {
+			"keccak256": "0x8298702c547f6bb63031c6130238944ed478454b4f159acc3ec3f55091a0cbc7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://8ce8e3e8b659f3f48fa901f63592bd93f6060bf876eeff07c2e92eb860050472",
+				"dweb:/ipfs/QmXnXe2NyvWam62yM44ToVxZC4yqUr9LNAVTUuvSS3ZWXd"
+			]
+		},
+		"remix_tests.sol": {
+			"keccak256": "0xe2783cdc204cba8c72494119339f1d90f9022b15d6c718c668b7f097d8e29787",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://bb6a22e64c7f16bcaab63b1c1a1b269d5be8a6d37bdd9dec1718477ab916b18e",
+				"dweb:/ipfs/QmdkW1tT5iadBvaHMCoskhDGZKnfdg8o1D9CcoQYtdJet7"
+			]
+		},
+		"tests/FarmRegistry_test.sol": {
+			"keccak256": "0xf4423ceb78e159e683f7abb2e0d2dd0120fe681d26f857b097758b8601255dff",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://930b7945eed80d13d4790b6e08237d2e9dd9cc07caf40758db20a1e8d7452b60",
+				"dweb:/ipfs/QmQyTsDAPLT9c6wpCTbnW58kHg1WNiCymeU5PuTAsKpFBW"
+			]
+		}
+	},
+	"version": 1
+}
